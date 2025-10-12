@@ -1,4 +1,4 @@
-# Getting Started with Python (Beginner Edition)
+# Getting Started with Python (Beginner Quickstart)
 
 A concise, beginner-friendly guide to installing Python, creating a virtual environment, and running your first script.
 
