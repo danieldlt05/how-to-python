@@ -15,6 +15,5 @@
 - During setup, check **"Add Python to PATH"**
 
 ## Verify
-'''bash
-python --version
-pip --version
+- python --version
+- pip --version
